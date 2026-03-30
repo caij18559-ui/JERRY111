@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Achievement | My First 5 km Run</title>
+    <meta
+      name="description"
+      content="A Bootstrap-powered personal achievement website about completing my first 5 km run and building a healthier weekly routine."
+    />
+    <!--
+    Third-party sources used in this project:
+    1. Bootstrap 5.3.7 CSS and JS via https://getbootstrap.com/
+    2. Google Fonts: Space Grotesk and Cormorant Garamond via https://fonts.google.com/
+    3. The favicon in assets/img was created specifically for this project.
+  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body
+    data-bs-spy="scroll"
+    data-bs-target="#site-nav"
+    data-bs-offset="110"
+    tabindex="0"
+  >
+    <header class="site-header">
+      <nav id="site-nav" class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid nav-shell">
+          <a class="navbar-brand" href="#hero">
+            <span class="brand-mark">My Achievement</span>
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#primaryNav"
+            aria-controls="primaryNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="primaryNav"
+          >
+            <ul class="navbar-nav align-items-lg-center">
+              <li class="nav-item">
+                <a class="nav-link" href="#story">Story</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#milestones">Milestones</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#timeline">Timeline</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#skills">Methods</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#reflection">Reflection</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero section -->
+      <section id="hero" class="hero-section">
+        <div class="hero-orbit hero-orbit-a"></div>
+        <div class="hero-orbit hero-orbit-b"></div>
+        <div class="hero-grid"></div>
+        <div class="hero-content container-fluid">
+          <div class="hero-shell">
+            <div class="hero-copy reveal is-visible">
+              <p class="hero-kicker">Individual Project for AST10962</p>
+              <p class="hero-brand">Steady Steps</p>
+              <h1>
+                Completing my first 5-kilometre run through a simple weekly
+                habit.
+              </h1>
+              <p class="hero-lead">
+                I want to show how I started with short walks and slow jogging,
+                kept a small routine during a busy semester, and finally
+                completed my first 5 km run.
+              </p>
+              <div class="hero-actions">
+                <a class="btn btn-accent btn-lg" href="#story"
+                  >Read the story</a
+                >
+                <a class="btn btn-outline-light btn-lg" href="#milestones"
+                  >See milestones</a
+                >
+              </div>
+              <p class="hero-note">
+                A simple record of how steady practice became a meaningful
+                personal result.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Story section -->
+      <section id="story" class="section-shell section-story reveal">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-8">
+              <p class="section-label">The Story</p>
+              <h2>
+                I chose a small life goal and proved to myself that consistency
+                matters more than speed.
+              </h2>
+              <p class="section-copy">
+                At the beginning of the semester, I often felt tired after class
+                and noticed that I spent too much time sitting and too little
+                time moving. Instead of setting a large and unrealistic target,
+                I gave myself one simple goal: build enough stamina and
+                discipline to finish a 5-kilometre run.
+              </p>
+              <p class="section-copy">
+                I chose this as my personal achievement because it is not about
+                winning a prize. It is about persistence, self-management, and
+                gradual improvement in daily life. At the same time, it gave me
+                a meaningful personal topic that I could present through a clear
+                and honest story.
+              </p>
+              <blockquote class="achievement-quote">
+                "I learned that progress becomes visible when I stop waiting for
+                perfect motivation and simply keep moving."
+              </blockquote>
+              <div class="story-points">
+                <div>
+                  <span class="story-title">Why I chose it</span>
+                  <p>
+                    The story comes from real life, so it feels personal,
+                    honest, and easy for others to understand.
+                  </p>
+                </div>
+                <div>
+                  <span class="story-title">Why I am proud of it</span>
+                  <p>
+                    I did not rely on talent or speed. I built a routine, kept
+                    it during busy weeks, and reached the goal step by step.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Milestones section -->
+      <section id="milestones" class="section-shell section-milestones reveal">
+        <div class="container">
+          <div class="milestone-header">
+            <div>
+              <p class="section-label">Milestones</p>
+              <h2>
+                Three simple facts explain why this achievement matters to me.
+              </h2>
+            </div>
+            <p class="section-copy">
+              Instead of using complicated graphics, I used short facts and
+              clear explanations to make the page easy to read. These milestones
+              show the time, routine, and final result behind my progress.
+            </p>
+          </div>
+          <div class="milestone-grid">
+            <article class="milestone-item">
+              <p class="milestone-number">08</p>
+              <span class="milestone-unit">weeks</span>
+              <h3>From short walks to steady runs</h3>
+              <p>
+                I did not begin with long distances. I started with light
+                exercise and increased my effort gradually.
+              </p>
+            </article>
+            <article class="milestone-item">
+              <p class="milestone-number">03</p>
+              <span class="milestone-unit">days each week</span>
+              <h3>A routine I could really keep</h3>
+              <p>
+                I chose a schedule that matched my study life, which made the
+                habit realistic instead of stressful.
+              </p>
+            </article>
+            <article class="milestone-item">
+              <p class="milestone-number">05</p>
+              <span class="milestone-unit">kilometres</span>
+              <h3>My first full target completed</h3>
+              <p>
+                Reaching the final distance gave me confidence because I could
+                clearly see the result of daily effort.
+              </p>
+            </article>
+          </div>
+          <div class="habit-strip">
+            <div class="habit-item">
+              <span class="story-title">Habit 1</span>
+              <p>
+                I warmed up before running so I could avoid unnecessary strain
+                and start calmly.
+              </p>
+            </div>
+            <div class="habit-item">
+              <span class="story-title">Habit 2</span>
+              <p>
+                I focused on breathing and pace instead of speed, which helped
+                me stay consistent.
+              </p>
+            </div>
+            <div class="habit-item">
+              <span class="story-title">Habit 3</span>
+              <p>
+                I marked each completed run in my weekly plan, which kept the
+                progress visible and motivating.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Timeline section -->
+      <section id="timeline" class="section-shell section-dark reveal">
+        <div class="container">
+          <div class="timeline-layout">
+            <div class="timeline-intro">
+              <p class="section-label section-label-light">The Timeline</p>
+              <h2>How I finished the project step by step.</h2>
+              <p>
+                I divided the experience into a few clear stages so it would be
+                easy to see how a simple daily habit can grow into a meaningful
+                result.
+              </p>
+            </div>
+            <ol class="timeline-list">
+              <li>
+                <span class="timeline-number">01</span>
+                <div>
+                  <h3>Start with very small steps</h3>
+                  <p>
+                    At first, I only walked and jogged for a short time after
+                    class because I wanted to build the habit without feeling
+                    too much pressure.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-number">02</span>
+                <div>
+                  <h3>Build a weekly routine</h3>
+                  <p>
+                    I fixed a simple schedule of three running sessions each
+                    week so the goal would fit around coursework and other
+                    responsibilities.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-number">03</span>
+                <div>
+                  <h3>Improve gradually</h3>
+                  <p>
+                    I slowly increased the distance, learned how to keep a
+                    steady pace, and paid more attention to breathing, rest, and
+                    recovery.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-number">04</span>
+                <div>
+                  <h3>Finish the 5 km run</h3>
+                  <p>
+                    When I finally completed the full distance, the achievement
+                    felt meaningful because it came from patience and discipline
+                    rather than one moment of excitement.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- Methods section -->
+      <section id="skills" class="section-shell section-skills reveal">
+        <div class="container">
+          <div class="row g-5 align-items-start">
+            <div class="col-lg-5">
+              <p class="section-label">My Approach</p>
+              <h2>
+                This section explains the habits that helped me complete my
+                first 5-kilometre run.
+              </h2>
+              <p class="section-copy">
+                I focused on a simple and repeatable routine: fixed running
+                days, short warm-up, steady pace, and weekly notes. These
+                methods kept me consistent even when my study schedule was busy.
+              </p>
+              <ul
+                class="skill-tags"
+                aria-label="Key strengths shown in the project"
+              >
+                <li>Three sessions each week</li>
+                <li>Warm-up before every run</li>
+                <li>Steady pace over speed</li>
+                <li>Sleep and recovery</li>
+                <li>Weekly progress notes</li>
+                <li>Small goals and milestones</li>
+              </ul>
+            </div>
+            <div class="col-lg-7">
+              <div class="skill-panel">
+                <article class="skill-item">
+                  <h3>Weekly rhythm</h3>
+                  <p>
+                    I kept three regular sessions each week so training could
+                    fit around classwork without becoming too stressful.
+                  </p>
+                </article>
+                <article class="skill-item">
+                  <h3>Warm-up and safety</h3>
+                  <p>
+                    I spent a few minutes warming up before running, which
+                    helped reduce strain and made each session smoother.
+                  </p>
+                </article>
+                <article class="skill-item">
+                  <h3>Pacing mindset</h3>
+                  <p>
+                    I stopped chasing speed and focused on a steady pace, so I
+                    could build endurance without losing motivation.
+                  </p>
+                </article>
+                <article class="skill-item">
+                  <h3>Recovery habits</h3>
+                  <p>
+                    I paid attention to hydration, sleep, and rest days, because
+                    recovery was just as important as training itself.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reflection section -->
+      <section id="reflection" class="section-shell section-reflection reveal">
+        <div class="container">
+          <div class="row g-5 align-items-start">
+            <div class="col-lg-5">
+              <p class="section-label">Reflection</p>
+              <h2>What this achievement taught me.</h2>
+              <p class="section-copy">
+                This achievement reminded me that progress in daily life usually
+                comes from repetition, not from a dramatic beginning. Once I
+                accepted that small effort still counts, it became easier to
+                stay patient and keep going.
+              </p>
+              <p class="section-copy">
+                This process also changed the way I think about goals. I learned
+                that if I break one large target into smaller weekly actions, I
+                can stay calm, avoid giving up halfway, and build confidence at
+                a steady pace.
+              </p>
+              <div class="reflection-actions">
+                <a class="btn btn-accent" href="#hero">Back to top</a>
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <div class="accordion custom-accordion" id="reflectionAccordion">
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button
+                      class="accordion-button"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseOne"
+                      aria-expanded="true"
+                      aria-controls="collapseOne"
+                    >
+                      Most difficult part
+                    </button>
+                  </h3>
+                  <div
+                    id="collapseOne"
+                    class="accordion-collapse collapse show"
+                    data-bs-parent="#reflectionAccordion"
+                  >
+                    <div class="accordion-body">
+                      The hardest part was staying consistent during busy study
+                      weeks. Some days I wanted to skip exercise, but the real
+                      challenge was learning to continue even when I felt tired
+                      or unmotivated.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseTwo"
+                      aria-expanded="false"
+                      aria-controls="collapseTwo"
+                    >
+                      What improved most
+                    </button>
+                  </h3>
+                  <div
+                    id="collapseTwo"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#reflectionAccordion"
+                  >
+                    <div class="accordion-body">
+                      I improved most in self-discipline and planning. I became
+                      better at arranging study and exercise time, and I no
+                      longer wait for perfect motivation before taking action.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseThree"
+                      aria-expanded="false"
+                      aria-controls="collapseThree"
+                    >
+                      What I would do next
+                    </button>
+                  </h3>
+                  <div
+                    id="collapseThree"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#reflectionAccordion"
+                  >
+                    <div class="accordion-body">
+                      If I continued this personal goal, I would train for a
+                      longer distance and keep a simple running diary to record
+                      each week of progress.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-note">
+          <p>
+            Personal achievement story: from short walks to my first 5-kilometre
+            run.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
